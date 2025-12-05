@@ -16,6 +16,7 @@
   "dependencies": {
     "cors": "^2.8.5",
     "cyberchief-bolt": "^0.0.41",
+    "dotenv": "^17.2.3",
     "express": "^4.18.2"
   }
 }
